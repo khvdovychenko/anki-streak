@@ -30,8 +30,8 @@
   "timezone": "Europe/Dublin",
   "day_start_hour": 4
  },
- "generated_at": "2026-11-22T21:17+00:00",
- "today": "2026-11-22",
+ "generated_at": "2026-11-27T13:54+00:00",
+ "today": "2026-11-27",
  "streak": {
   "current": 0,
   "longest": 31,
@@ -253,13 +253,6 @@
  ],
  "weekly": [
   {
-   "week": "2026-05-25",
-   "reviews": 0,
-   "minutes": 0,
-   "retention": null,
-   "new_cards": 0
-  },
-  {
    "week": "2026-06-01",
    "reviews": 0,
    "minutes": 0,
@@ -433,34 +426,16 @@
    "minutes": 0,
    "retention": null,
    "new_cards": 0
+  },
+  {
+   "week": "2026-11-23",
+   "reviews": 0,
+   "minutes": 0,
+   "retention": null,
+   "new_cards": 0
   }
  ],
  "heatmap": [
-  {
-   "date": "2025-11-23",
-   "reviews": 0,
-   "minutes": 0.0
-  },
-  {
-   "date": "2025-11-24",
-   "reviews": 0,
-   "minutes": 0.0
-  },
-  {
-   "date": "2025-11-25",
-   "reviews": 0,
-   "minutes": 0.0
-  },
-  {
-   "date": "2025-11-26",
-   "reviews": 0,
-   "minutes": 0.0
-  },
-  {
-   "date": "2025-11-27",
-   "reviews": 0,
-   "minutes": 0.0
-  },
   {
    "date": "2025-11-28",
    "reviews": 0,
@@ -2260,32 +2235,37 @@
    "date": "2026-11-22",
    "reviews": 0,
    "minutes": 0.0
+  },
+  {
+   "date": "2026-11-23",
+   "reviews": 0,
+   "minutes": 0.0
+  },
+  {
+   "date": "2026-11-24",
+   "reviews": 0,
+   "minutes": 0.0
+  },
+  {
+   "date": "2026-11-25",
+   "reviews": 0,
+   "minutes": 0.0
+  },
+  {
+   "date": "2026-11-26",
+   "reviews": 0,
+   "minutes": 0.0
+  },
+  {
+   "date": "2026-11-27",
+   "reviews": 0,
+   "minutes": 0.0
   }
  ],
  "forecast": [
   {
-   "date": "2026-11-22",
-   "due": 28
-  },
-  {
-   "date": "2026-11-23",
-   "due": 0
-  },
-  {
-   "date": "2026-11-24",
-   "due": 0
-  },
-  {
-   "date": "2026-11-25",
-   "due": 0
-  },
-  {
-   "date": "2026-11-26",
-   "due": 0
-  },
-  {
    "date": "2026-11-27",
-   "due": 0
+   "due": 28
   },
   {
    "date": "2026-11-28",
@@ -2317,6 +2297,26 @@
   },
   {
    "date": "2026-12-05",
+   "due": 0
+  },
+  {
+   "date": "2026-12-06",
+   "due": 0
+  },
+  {
+   "date": "2026-12-07",
+   "due": 0
+  },
+  {
+   "date": "2026-12-08",
+   "due": 0
+  },
+  {
+   "date": "2026-12-09",
+   "due": 0
+  },
+  {
+   "date": "2026-12-10",
    "due": 0
   }
  ],

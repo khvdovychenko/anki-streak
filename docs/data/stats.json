@@ -30,8 +30,8 @@
   "timezone": "Europe/Dublin",
   "day_start_hour": 4
  },
- "generated_at": "2026-11-29T19:04+00:00",
- "today": "2026-11-29",
+ "generated_at": "2026-11-30T10:25+00:00",
+ "today": "2026-11-30",
  "streak": {
   "current": 0,
   "longest": 31,
@@ -253,13 +253,6 @@
  ],
  "weekly": [
   {
-   "week": "2026-06-01",
-   "reviews": 0,
-   "minutes": 0,
-   "retention": null,
-   "new_cards": 0
-  },
-  {
    "week": "2026-06-08",
    "reviews": 0,
    "minutes": 0,
@@ -433,14 +426,16 @@
    "minutes": 0,
    "retention": null,
    "new_cards": 0
+  },
+  {
+   "week": "2026-11-30",
+   "reviews": 0,
+   "minutes": 0,
+   "retention": null,
+   "new_cards": 0
   }
  ],
  "heatmap": [
-  {
-   "date": "2025-11-30",
-   "reviews": 0,
-   "minutes": 0.0
-  },
   {
    "date": "2025-12-01",
    "reviews": 0,
@@ -2260,16 +2255,17 @@
    "date": "2026-11-29",
    "reviews": 0,
    "minutes": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "reviews": 0,
+   "minutes": 0.0
   }
  ],
  "forecast": [
   {
-   "date": "2026-11-29",
-   "due": 28
-  },
-  {
    "date": "2026-11-30",
-   "due": 0
+   "due": 28
   },
   {
    "date": "2026-12-01",
@@ -2317,6 +2313,10 @@
   },
   {
    "date": "2026-12-12",
+   "due": 0
+  },
+  {
+   "date": "2026-12-13",
    "due": 0
   }
  ],

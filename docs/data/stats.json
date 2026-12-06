@@ -30,8 +30,8 @@
   "timezone": "Europe/Dublin",
   "day_start_hour": 4
  },
- "generated_at": "2026-12-04T08:22+00:00",
- "today": "2026-12-04",
+ "generated_at": "2026-12-06T21:18+00:00",
+ "today": "2026-12-06",
  "streak": {
   "current": 0,
   "longest": 31,
@@ -53,16 +53,16 @@
   "retention_30d": null
  },
  "ratings_30d": {
-  "again": 11,
+  "again": 7,
   "hard": 0,
-  "good": 11,
-  "easy": 31
+  "good": 9,
+  "easy": 23
  },
  "decks": [
   {
    "name": "Vocabulaire",
    "reviews_total": 56,
-   "reviews_30d": 52,
+   "reviews_30d": 39,
    "retention_30d": null,
    "mature_retention_30d": null,
    "avg_seconds": 10.9,
@@ -78,7 +78,7 @@
   {
    "name": "Deleted decks",
    "reviews_total": 1634,
-   "reviews_30d": 1,
+   "reviews_30d": 0,
    "retention_30d": null,
    "mature_retention_30d": null,
    "avg_seconds": 14.1,
@@ -436,16 +436,6 @@
   }
  ],
  "heatmap": [
-  {
-   "date": "2025-12-05",
-   "reviews": 0,
-   "minutes": 0.0
-  },
-  {
-   "date": "2025-12-06",
-   "reviews": 0,
-   "minutes": 0.0
-  },
   {
    "date": "2025-12-07",
    "reviews": 0,
@@ -2260,20 +2250,22 @@
    "date": "2026-12-04",
    "reviews": 0,
    "minutes": 0.0
+  },
+  {
+   "date": "2026-12-05",
+   "reviews": 0,
+   "minutes": 0.0
+  },
+  {
+   "date": "2026-12-06",
+   "reviews": 0,
+   "minutes": 0.0
   }
  ],
  "forecast": [
   {
-   "date": "2026-12-04",
-   "due": 28
-  },
-  {
-   "date": "2026-12-05",
-   "due": 0
-  },
-  {
    "date": "2026-12-06",
-   "due": 0
+   "due": 28
   },
   {
    "date": "2026-12-07",
@@ -2317,6 +2309,14 @@
   },
   {
    "date": "2026-12-17",
+   "due": 0
+  },
+  {
+   "date": "2026-12-18",
+   "due": 0
+  },
+  {
+   "date": "2026-12-19",
    "due": 0
   }
  ],

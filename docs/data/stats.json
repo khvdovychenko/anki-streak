@@ -30,8 +30,8 @@
   "timezone": "Europe/Dublin",
   "day_start_hour": 4
  },
- "generated_at": "2026-12-06T21:18+00:00",
- "today": "2026-12-06",
+ "generated_at": "2026-12-08T14:04+00:00",
+ "today": "2026-12-08",
  "streak": {
   "current": 0,
   "longest": 31,
@@ -53,28 +53,12 @@
   "retention_30d": null
  },
  "ratings_30d": {
-  "again": 7,
+  "again": 0,
   "hard": 0,
-  "good": 9,
-  "easy": 23
+  "good": 0,
+  "easy": 0
  },
  "decks": [
-  {
-   "name": "Vocabulaire",
-   "reviews_total": 56,
-   "reviews_30d": 39,
-   "retention_30d": null,
-   "mature_retention_30d": null,
-   "avg_seconds": 10.9,
-   "cards": {
-    "new": 1020,
-    "learning": 1,
-    "young": 28,
-    "mature": 3,
-    "suspended": 0,
-    "leeches": 0
-   }
-  },
   {
    "name": "Deleted decks",
    "reviews_total": 1634,
@@ -87,6 +71,22 @@
     "learning": 0,
     "young": 0,
     "mature": 0,
+    "suspended": 0,
+    "leeches": 0
+   }
+  },
+  {
+   "name": "Vocabulaire",
+   "reviews_total": 56,
+   "reviews_30d": 0,
+   "retention_30d": null,
+   "mature_retention_30d": null,
+   "avg_seconds": 10.9,
+   "cards": {
+    "new": 1020,
+    "learning": 1,
+    "young": 28,
+    "mature": 3,
     "suspended": 0,
     "leeches": 0
    }
@@ -252,13 +252,6 @@
   }
  ],
  "weekly": [
-  {
-   "week": "2026-06-08",
-   "reviews": 0,
-   "minutes": 0,
-   "retention": null,
-   "new_cards": 0
-  },
   {
    "week": "2026-06-15",
    "reviews": 0,
@@ -433,19 +426,16 @@
    "minutes": 0,
    "retention": null,
    "new_cards": 0
+  },
+  {
+   "week": "2026-12-07",
+   "reviews": 0,
+   "minutes": 0,
+   "retention": null,
+   "new_cards": 0
   }
  ],
  "heatmap": [
-  {
-   "date": "2025-12-07",
-   "reviews": 0,
-   "minutes": 0.0
-  },
-  {
-   "date": "2025-12-08",
-   "reviews": 0,
-   "minutes": 0.0
-  },
   {
    "date": "2025-12-09",
    "reviews": 0,
@@ -2260,20 +2250,22 @@
    "date": "2026-12-06",
    "reviews": 0,
    "minutes": 0.0
+  },
+  {
+   "date": "2026-12-07",
+   "reviews": 0,
+   "minutes": 0.0
+  },
+  {
+   "date": "2026-12-08",
+   "reviews": 0,
+   "minutes": 0.0
   }
  ],
  "forecast": [
   {
-   "date": "2026-12-06",
-   "due": 28
-  },
-  {
-   "date": "2026-12-07",
-   "due": 0
-  },
-  {
    "date": "2026-12-08",
-   "due": 0
+   "due": 28
   },
   {
    "date": "2026-12-09",
@@ -2317,6 +2309,14 @@
   },
   {
    "date": "2026-12-19",
+   "due": 0
+  },
+  {
+   "date": "2026-12-20",
+   "due": 0
+  },
+  {
+   "date": "2026-12-21",
    "due": 0
   }
  ],

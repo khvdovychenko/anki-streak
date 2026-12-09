@@ -30,8 +30,8 @@
   "timezone": "Europe/Dublin",
   "day_start_hour": 4
  },
- "generated_at": "2026-12-08T14:04+00:00",
- "today": "2026-12-08",
+ "generated_at": "2026-12-09T12:04+00:00",
+ "today": "2026-12-09",
  "streak": {
   "current": 0,
   "longest": 31,
@@ -436,11 +436,6 @@
   }
  ],
  "heatmap": [
-  {
-   "date": "2025-12-09",
-   "reviews": 0,
-   "minutes": 0.0
-  },
   {
    "date": "2025-12-10",
    "reviews": 0,
@@ -2260,16 +2255,17 @@
    "date": "2026-12-08",
    "reviews": 0,
    "minutes": 0.0
+  },
+  {
+   "date": "2026-12-09",
+   "reviews": 0,
+   "minutes": 0.0
   }
  ],
  "forecast": [
   {
-   "date": "2026-12-08",
-   "due": 28
-  },
-  {
    "date": "2026-12-09",
-   "due": 0
+   "due": 28
   },
   {
    "date": "2026-12-10",
@@ -2317,6 +2313,10 @@
   },
   {
    "date": "2026-12-21",
+   "due": 0
+  },
+  {
+   "date": "2026-12-22",
    "due": 0
   }
  ],

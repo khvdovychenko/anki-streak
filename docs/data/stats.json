@@ -30,8 +30,8 @@
   "timezone": "Europe/Dublin",
   "day_start_hour": 4
  },
- "generated_at": "2026-12-27T21:04+00:00",
- "today": "2026-12-27",
+ "generated_at": "2026-12-28T08:11+00:00",
+ "today": "2026-12-28",
  "streak": {
   "current": 0,
   "longest": 31,
@@ -49,7 +49,7 @@
   "study_days": 43,
   "first_day": "2026-07-16",
   "avg_reviews_per_study_day": 39,
-  "consistency_90d": 6,
+  "consistency_90d": 4,
   "retention_30d": null
  },
  "ratings_30d": {
@@ -253,13 +253,6 @@
  ],
  "weekly": [
   {
-   "week": "2026-06-29",
-   "reviews": 0,
-   "minutes": 0,
-   "retention": null,
-   "new_cards": 0
-  },
-  {
    "week": "2026-07-06",
    "reviews": 0,
    "minutes": 0,
@@ -433,14 +426,16 @@
    "minutes": 0,
    "retention": null,
    "new_cards": 0
+  },
+  {
+   "week": "2026-12-28",
+   "reviews": 0,
+   "minutes": 0,
+   "retention": null,
+   "new_cards": 0
   }
  ],
  "heatmap": [
-  {
-   "date": "2025-12-28",
-   "reviews": 0,
-   "minutes": 0.0
-  },
   {
    "date": "2025-12-29",
    "reviews": 0,
@@ -2260,16 +2255,17 @@
    "date": "2026-12-27",
    "reviews": 0,
    "minutes": 0.0
+  },
+  {
+   "date": "2026-12-28",
+   "reviews": 0,
+   "minutes": 0.0
   }
  ],
  "forecast": [
   {
-   "date": "2026-12-27",
-   "due": 28
-  },
-  {
    "date": "2026-12-28",
-   "due": 0
+   "due": 28
   },
   {
    "date": "2026-12-29",
@@ -2317,6 +2313,10 @@
   },
   {
    "date": "2027-01-09",
+   "due": 0
+  },
+  {
+   "date": "2027-01-10",
    "due": 0
   }
  ],
